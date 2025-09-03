@@ -3,6 +3,8 @@
 CogniAI is a modern **AI-powered analytics platform** built with **Next.js, Tailwind CSS, and shadcn/ui**.  
 It transforms raw data into **actionable insights** with a sleek, responsive, and interactive frontend.  
 
+## Live link : https://cogni-ai-landing.vercel.app/
+
 ---
 
 ## ✨ Features  
